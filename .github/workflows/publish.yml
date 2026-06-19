@@ -13,7 +13,7 @@ jobs:
       id-token: write   # required for npm Trusted Publishing (OIDC)
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       # registry-url makes setup-node write the registry into the userconfig
       # .npmrc (npm needs that to anchor the OIDC exchange). It ALSO writes a
