@@ -72,7 +72,7 @@
     "prettier": "^3.8.4",
     "storybook": "^10.4.3",
     "style-dictionary": "^5.4.4",
-    "typescript": "~6.0.3",
+    "typescript": "~7.0.2",
     "vitest": "^4.1.8",
     "wait-on": "^9.0.10"
   },
