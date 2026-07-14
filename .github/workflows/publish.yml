@@ -19,7 +19,7 @@ jobs:
       # .npmrc (npm needs that to anchor the OIDC exchange). It ALSO writes a
       # placeholder _authToken, which we strip below so npm uses OIDC instead
       # of attempting (failed) token auth.
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
