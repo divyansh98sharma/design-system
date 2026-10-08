@@ -1,5 +1,48 @@
 // Design System Tokens — must be first (@use rule requirement)
 @use './ds/tokens/index';
+@import url('https://ds-cdn.prod-east.frontend.public.atl-paas.net/assets/font-rules/v6/atlassian-fonts.css');
+@import url('https://ds-cdn.prod-east.frontend.public.atl-paas.net/assets/font-rules/v6/brand-fonts.css');
 
-// Google Fonts — Open Sans (matches Figma font-family variable)
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap');
+:root {
+  --ds-font-sans: 'Atlassian Sans', 'Charlie Text', 'Segoe UI Variable', 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --ds-bg: #1d212b;
+  --ds-surface: #1b2029;
+  --ds-text: #dfe1e6;
+  --ds-muted: #aeb6c4;
+  --ds-link: #79a6f6;
+  --ds-link-hover: #9fc1ff;
+  --ds-border: #313744;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--ds-bg);
+  color: var(--ds-text);
+  font-family: var(--ds-font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+  min-height: 100%;
+}
+
+a {
+  color: var(--ds-link);
+}
+
+a:hover {
+  color: var(--ds-link-hover);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--ds-text);
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}

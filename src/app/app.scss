@@ -1,0 +1,160 @@
+:host {
+  color: var(--ds-text);
+  display: block;
+  min-height: 100dvh;
+}
+
+.app-shell {
+  background: #1f2129;
+  display: grid;
+  grid-template-columns: 264px 1fr;
+  min-height: 100dvh;
+}
+
+.sidebar {
+  background: #1f2129;
+  border-right: 1px solid #2a2f3a;
+  overflow: auto;
+  padding: 0.6rem 0.35rem 1.25rem;
+}
+
+.brand {
+  align-items: center;
+  color: #f4f5f7;
+  display: inline-flex;
+  gap: 0.55rem;
+  margin: 0 0 0.7rem 0.4rem;
+  text-decoration: none;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #4c9aff;
+  border-radius: 3px;
+  color: #0f1117;
+  display: inline-flex;
+  font-size: 0.72rem;
+  font-weight: 800;
+  height: 1.2rem;
+  justify-content: center;
+  width: 1.2rem;
+}
+
+.brand-text {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.tree-nav {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.tree-section {
+  padding: 0 0.15rem;
+}
+
+.section-link {
+  border-radius: 4px;
+  color: #aeb6c4;
+  display: block;
+  font-size: 0.96rem;
+  font-weight: 600;
+  padding: 0.34rem 0.5rem;
+  text-decoration: none;
+}
+
+.section-link::before {
+  color: #7f8898;
+  content: "›";
+  display: inline-block;
+  margin-right: 0.35rem;
+}
+
+.section-link.active {
+  background: #253858;
+  color: #79a6f6;
+}
+
+.tree-groups {
+  margin: 0.2rem 0 0.35rem;
+  padding-left: 0.45rem;
+}
+
+.group-title {
+  color: #7a869a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin: 0.45rem 0 0.2rem;
+  text-transform: none;
+}
+
+.tree-groups ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tree-groups li {
+  align-items: center;
+  display: flex;
+  gap: 0.3rem;
+  justify-content: space-between;
+}
+
+.tree-groups a {
+  border-radius: 4px;
+  color: #8f9bb3;
+  display: block;
+  flex: 1;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  padding: 0.34rem 0.42rem;
+  text-decoration: none;
+}
+
+.tree-groups a::before {
+  color: #6f7785;
+  content: "›";
+  display: inline-block;
+  margin-right: 0.32rem;
+}
+
+.tree-groups a.active-item {
+  background: #253858;
+  color: #79a6f6;
+}
+
+.status-pill {
+  background: #2f2a3d;
+  border: 1px solid #5f5480;
+  border-radius: 999px;
+  color: #c7b8ff;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 0.05rem 0.32rem;
+  text-transform: uppercase;
+}
+
+.content-wrap {
+  background: #1f2129;
+  color: #c7cedb;
+  margin: 0;
+  max-width: none;
+  min-width: 0;
+  padding: 1.9rem 2.4rem 3.2rem;
+}
+
+@media (max-width: 1100px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #2b3140;
+    max-height: 38vh;
+  }
+}
